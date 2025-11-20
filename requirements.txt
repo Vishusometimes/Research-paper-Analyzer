@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+transformers
+sentence-transformers
+yake
+scikit-learn
+torch
+numpy
